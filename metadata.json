@@ -1,0 +1,8 @@
+{
+  "name": "RootWise AI",
+  "description": "Grievance Root-Cause Intelligence and Repeat-Complaint Prevention System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
